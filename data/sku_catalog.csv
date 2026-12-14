@@ -1,0 +1,27 @@
+sku_id,category,warehouse_id,unit_cost,lead_time_days,safety_stock_target
+SKU-001,Industrial,WH-South,88.71,2,49
+SKU-002,Apparel,WH-Central,236.42,8,113
+SKU-003,Home & Kitchen,WH-North,184.9,3,92
+SKU-004,Apparel,WH-South,20.98,2,111
+SKU-005,Industrial,WH-South,81.59,2,64
+SKU-006,Apparel,WH-North,235.38,3,72
+SKU-007,Home & Kitchen,WH-South,194.18,10,106
+SKU-008,Home & Kitchen,WH-South,59.62,4,96
+SKU-009,Electronics,WH-North,218.7,10,109
+SKU-010,Apparel,WH-South,157.86,7,112
+SKU-011,Electronics,WH-North,16.82,10,111
+SKU-012,Apparel,WH-North,13.96,8,56
+SKU-013,Industrial,WH-Central,98.94,3,90
+SKU-014,Electronics,WH-South,182.65,3,74
+SKU-015,Industrial,WH-South,113.26,8,116
+SKU-016,Apparel,WH-South,152.27,2,110
+SKU-017,Home & Kitchen,WH-North,56.06,7,72
+SKU-018,Electronics,WH-South,158.35,3,33
+SKU-019,Apparel,WH-North,40.95,9,116
+SKU-020,Electronics,WH-Central,92.33,2,92
+SKU-021,Industrial,WH-Central,171.8,7,71
+SKU-022,Electronics,WH-South,108.72,6,102
+SKU-023,Apparel,WH-North,156.06,2,79
+SKU-024,Industrial,WH-North,40.56,8,83
+SKU-002,Apparel,WH-Central,236.42,8,113
+SKU-008,Home & Kitchen,WH-South,59.62,4,96

@@ -1,0 +1,17 @@
+[
+  {
+    "scenario_name": "Baseline",
+    "demand_mult": 1.0,
+    "lead_time_add_days": 0
+  },
+  {
+    "scenario_name": "Promo Spike",
+    "demand_mult": 1.4,
+    "lead_time_add_days": 1
+  },
+  {
+    "scenario_name": "Port Delay Shock",
+    "demand_mult": 1.15,
+    "lead_time_add_days": 5
+  }
+]
